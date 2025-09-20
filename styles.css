@@ -1,0 +1,57 @@
+body {
+    background-color: aliceblue;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: darkslategrey;
+    text-align: center;
+}
+
+h2 {
+    color: #2E4053;
+    border-bottom: 2px solid powderblue;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #1A5276;
+}
+
+.intro-text {
+    color: darkslateblue;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.service-block {
+    background-color: white;
+    border: 1px solid powderblue;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.service-button {
+    display: inline-block;
+    background-color: #3498DB;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.service-button:hover {
+    background-color: #2E86C1;
+}
+
+.conclusion {
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: darkslategrey;
+    margin-top: 30px;
+}
+
